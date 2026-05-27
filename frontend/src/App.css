@@ -1,0 +1,235 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Global Letter Hover Effect */
+body * {
+  transition: all 0.3s ease;
+}
+
+body *:hover {
+  letter-spacing: 1px;
+  text-shadow: 0 0 8px rgba(179, 136, 255, 0.8);
+}
+
+body {
+  background: linear-gradient(135deg, #1a103d, #2a1b5a);
+  min-height: 100vh;
+  font-family: "Poppins", sans-serif;
+  color: white;
+}
+
+.container {
+  width: 90%;
+  max-width: 700px;
+  margin: 40px auto;
+  background: rgba(255, 255, 255, 0.08);
+  padding: 30px;
+  border-radius: 20px;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+  transition: 0.3s ease;
+}
+
+.container:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 40px rgba(138, 43, 226, 0.25);
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 25px;
+  font-size: 38px;
+  color: #b388ff;
+  letter-spacing: 1px;
+  transition: 0.3s ease;
+}
+
+h1:hover {
+  color: #d1c4ff;
+  text-shadow: 0 0 15px rgba(179, 136, 255, 0.6);
+}
+
+input,
+textarea {
+  width: 100%;
+  padding: 14px;
+  margin-top: 15px;
+  border: none;
+  border-radius: 12px;
+  outline: none;
+  font-size: 15px;
+  background: rgba(255, 255, 255, 0.15);
+  color: white;
+  transition: 0.3s ease;
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: #ddd;
+}
+
+input:hover,
+textarea:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+input:focus,
+textarea:focus {
+  box-shadow: 0 0 15px rgba(179, 136, 255, 0.5);
+}
+
+textarea {
+  min-height: 100px;
+  resize: none;
+}
+
+button {
+  border: none;
+  padding: 12px 18px;
+  margin-top: 15px;
+  margin-right: 10px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+button:hover {
+  transform: scale(1.08);
+  filter: brightness(1.2);
+  box-shadow: 0 5px 15px rgba(179, 136, 255, 0.4);
+}
+
+button:active {
+  transform: scale(0.95);
+}
+
+/* Add Task Button */
+.container > button {
+  width: 100%;
+  background: linear-gradient(45deg, #7c4dff, #b388ff);
+  color: white;
+  font-size: 16px;
+  transition: 0.3s ease;
+}
+
+.container > button:hover {
+  background: linear-gradient(45deg, #9c6bff, #d1c4ff);
+  box-shadow: 0 10px 25px rgba(179, 136, 255, 0.5);
+}
+
+/* Filter Buttons */
+.filters {
+  display: flex;
+  justify-content: center;
+  margin-top: 25px;
+  gap: 10px;
+}
+
+.filters button {
+  background: rgba(255, 255, 255, 0.15);
+  color: white;
+  min-width: 120px;
+  transition: 0.3s ease;
+}
+
+.filters button:hover {
+  background: linear-gradient(45deg, #7c4dff, #b388ff);
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(179, 136, 255, 0.4);
+}
+
+/* Task Cards */
+.task-list {
+  margin-top: 30px;
+}
+
+.task-card {
+  background: rgba(255, 255, 255, 0.12);
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 18px;
+  transition: 0.3s ease;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+}
+
+.task-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 15px 35px rgba(179, 136, 255, 0.25);
+}
+
+.task-card h3 {
+  color: #d1c4ff;
+  margin-bottom: 10px;
+  font-size: 24px;
+  transition: 0.3s ease;
+}
+
+.task-card h3:hover {
+  color: #ffffff;
+  text-shadow: 0 0 10px rgba(179, 136, 255, 0.6);
+}
+
+.task-card p {
+  margin: 8px 0;
+  color: #f1f1f1;
+  line-height: 1.5;
+}
+
+/* Status Colors */
+.completed {
+  color: #b388ff;
+  font-weight: bold;
+}
+
+.pending {
+  color: #d1c4ff;
+  font-weight: bold;
+}
+
+/* Buttons inside task cards */
+.task-card button:first-of-type {
+  background: linear-gradient(45deg, #7c4dff, #b388ff);
+  color: white;
+  transition: 0.3s ease;
+}
+
+.task-card button:first-of-type:hover {
+  transform: scale(1.1);
+  box-shadow: 0 8px 20px rgba(179, 136, 255, 0.5);
+}
+
+.task-card button:last-of-type {
+  background: linear-gradient(45deg, #5e35b1, #7c4dff);
+  color: white;
+  transition: 0.3s ease;
+}
+
+.task-card button:last-of-type:hover {
+  transform: scale(1.1);
+  box-shadow: 0 8px 20px rgba(124, 77, 255, 0.5);
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #7c4dff;
+  border-radius: 10px;
+  transition: 0.3s ease;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #b388ff;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
