@@ -1,16 +1,10 @@
-# Task Manager App
+# Task Manager
 
-A full-stack Task Manager application built using React, Node.js, Express, and MongoDB.
+Task management application built with the MERN stack.
 
-## Features
+---
 
-- Add tasks
-- Edit tasks
-- Delete tasks
-- Mark tasks as completed
-- Full-stack MERN application
-
-## Technologies Used
+## Tech Stack
 
 ### Frontend
 - React.js
@@ -23,27 +17,43 @@ A full-stack Task Manager application built using React, Node.js, Express, and M
 ### Database
 - MongoDB
 
-### Other Tools
+### Tools
 - Docker
-- Git & GitHub
+- Git
+- GitHub
 
-## Project Structure
+---
 
-Task1/
-│
-├── frontend/
-├── backend/
-└── docker-compose.yml
+## Features
+
+- Create tasks
+- Update tasks
+- Delete tasks
+- Mark tasks as completed
+- REST API integration
+- Responsive user interface
+
+---
+
+## Folder Structure
+
+```bash
+frontend/
+backend/
+docker-compose.yml
+```
+
+---
 
 ## Installation
 
-### Clone Repository
+### Clone the Repository
 
 ```bash
 git clone https://github.com/ThangellaVedaSaraswathi/Task-Manager.git
 ```
 
-## Backend Setup
+### Backend Setup
 
 ```bash
 cd backend
@@ -51,7 +61,7 @@ npm install
 npm start
 ```
 
-## Frontend Setup
+### Frontend Setup
 
 ```bash
 cd frontend
@@ -59,16 +69,23 @@ npm install
 npm start
 ```
 
+---
+
 ## Run with Docker
 
 ```bash
 docker-compose up
 ```
 
-## Author
+---
 
-Veda Saraswathi
+## API Endpoints
 
-## GitHub Repository
+| Method | Endpoint | Description |
+|--------|----------|-------------|
+| GET | /tasks | Get all tasks |
+| POST | /tasks | Create task |
+| PUT | /tasks/:id | Update task |
+| DELETE | /tasks/:id | Delete task |
 
-https://github.com/ThangellaVedaSaraswathi/Task-Manager
+---
